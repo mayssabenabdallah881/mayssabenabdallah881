@@ -6,7 +6,7 @@
 
 I'm interested in building intelligent systems that combine Large Language Models, knowledge graphs, machine learning, and data engineering.
 
-Currently looking for a **6 month PFE internship starting January 2027** in AI Engineering, Generative AI, Data Science, or Data Engineering.
+Currently looking for a **6- month PFE internship starting January 2027** in AI Engineering, Generative AI, Data Science, or Data Engineering.
 
 ---
 
